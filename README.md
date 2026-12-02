@@ -118,9 +118,57 @@ status:   open to opportunities
 <tr>
 <td colspan="2" valign="top">
 
+**[`multi-telas`](https://github.com/Thiagoolivs/Multi-telas) ↗** &nbsp; <sub>SaaS · produto completo</sub>
+
+Mídia indoor para TVs corporativas: várias zonas exibindo conteúdos ao mesmo tempo, painel de gestão que qualquer pessoa usa sem programar, cobrança integrada e app Android que mantém as TVs no ar. +1.000 commits, CI e testes automatizados.
+
+`node.js` &nbsp; `postgresql` &nbsp; `android` &nbsp; `java` &nbsp; `docker` &nbsp; `github-actions`
+
+[![source](https://img.shields.io/badge/source-0e0e10?style=flat-square&logo=github&logoColor=e2e2e6)](https://github.com/Thiagoolivs/Multi-telas)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+**[`fincontrol`](https://github.com/Thiagoolivs/FinControl) ↗** &nbsp; <sub>PWA · PF + PJ/MEI</sub>
+
+Finanças pessoais com Open Finance (Pluggy), alertas, metas, carteira e chat com IA. Auth com 2FA e notificações push.
+
+`next.js` &nbsp; `typescript` &nbsp; `prisma` &nbsp; `postgresql` &nbsp; `pwa`
+
+[![source](https://img.shields.io/badge/source-0e0e10?style=flat-square&logo=github&logoColor=e2e2e6)](https://github.com/Thiagoolivs/FinControl)
+
+</td>
+<td width="50%" valign="top">
+
+**[`questly`](https://github.com/Thiagoolivs/Questly) ↗** &nbsp; <sub>PWA · gamificação</sub>
+
+Hábitos, rotinas, treino e alimentação que viram jogo: pontos, sequências, conquistas e placar — sozinho, em casal ou em grupo.
+
+`fastapi` &nbsp; `react` &nbsp; `sqlalchemy` &nbsp; `docker`
+
+[![source](https://img.shields.io/badge/source-0e0e10?style=flat-square&logo=github&logoColor=e2e2e6)](https://github.com/Thiagoolivs/Questly)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+**[`leitor-canhotos`](https://github.com/Thiagoolivs/leitor_canhotos) ↗** &nbsp; <sub>automação em produção</sub>
+
+Leitura e conciliação de canhotos de NF escaneados com OCR + IA. Transformou 12–24 h de trabalho manual em ~1 h, com revisão só dos casos duvidosos.
+
+`django` &nbsp; `ocr` &nbsp; `python` &nbsp; `docker`
+
+[![source](https://img.shields.io/badge/source-0e0e10?style=flat-square&logo=github&logoColor=e2e2e6)](https://github.com/Thiagoolivs/leitor_canhotos)
+
+</td>
+<td width="50%" valign="top">
+
 **[`chargegrid-ai`](https://github.com/Thiagoolivs/chargedgrid-ai) ↗** &nbsp; <sub>EV Challenge 2026 · FIAP × GoodWe</sub>
 
-Chatbot de suporte técnico com RAG para carregadores GoodWe HCA-G2 — busca híbrida (FAISS + BM25), roteamento com LangGraph e comparação Groq × Gemini.
+Assistente técnico com RAG para carregadores GoodWe HCA-G2 — busca híbrida (FAISS + BM25), agente em LangGraph com guardrails e comparação Groq × Gemini.
 
 `python` &nbsp; `langgraph` &nbsp; `rag` &nbsp; `faiss` &nbsp; `groq` &nbsp; `gemini`
 
@@ -131,26 +179,24 @@ Chatbot de suporte técnico com RAG para carregadores GoodWe HCA-G2 — busca h�
 <tr>
 <td width="50%" valign="top">
 
-**[`talentmatch-ai`](https://talentmatch-ai-production-cb2b.up.railway.app/) ↗**
+**[`talentmatch-ai`](https://talentmatch-ai-production-cb2b.up.railway.app/) ↗** &nbsp; <sub>código privado</sub>
 
-Plataforma com IA para match entre talentos e oportunidades via análise e recomendação inteligente.
+Plataforma com IA para match entre talentos e vagas, com análise e recomendação inteligente.
 
 `python` &nbsp; `django` &nbsp; `openai` &nbsp; `railway`
 
 [![demo](https://img.shields.io/badge/live_demo-0e0e10?style=flat-square&logo=railway&logoColor=4F8EF7)](https://talentmatch-ai-production-cb2b.up.railway.app/)
-[![source](https://img.shields.io/badge/source-0e0e10?style=flat-square&logo=github&logoColor=e2e2e6)](https://github.com/Thiagoolivs/talentmatch-ai)
 
 </td>
 <td width="50%" valign="top">
 
-**[`pesquisa-ai`](https://pesquisa-ai-production.up.railway.app/) ↗**
+**[`landing-page-law`](https://github.com/Thiagoolivs/landing-page-law) ↗** &nbsp; <sub>projeto para cliente</sub>
 
-Plataforma de análise de dados com geração de insights e visualizações interativas usando IA.
+Landing page para advocacia focada em conversão, SEO técnico e performance, com deploy contínuo no Railway.
 
-`python` &nbsp; `django` &nbsp; `chart.js` &nbsp; `openai`
+`next.js` &nbsp; `typescript` &nbsp; `tailwind` &nbsp; `framer-motion`
 
-[![demo](https://img.shields.io/badge/live_demo-0e0e10?style=flat-square&logo=railway&logoColor=4F8EF7)](https://pesquisa-ai-production.up.railway.app/)
-[![source](https://img.shields.io/badge/source-0e0e10?style=flat-square&logo=github&logoColor=e2e2e6)](https://github.com/Thiagoolivs/Pesquisa-AI)
+[![source](https://img.shields.io/badge/source-0e0e10?style=flat-square&logo=github&logoColor=e2e2e6)](https://github.com/Thiagoolivs/landing-page-law)
 
 </td>
 </tr>
