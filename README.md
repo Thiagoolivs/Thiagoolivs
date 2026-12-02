@@ -166,13 +166,13 @@ Plataforma de análise de dados com geração de insights e visualizações inte
 
 <div align="center">
 
-<img height="155" src="https://github-readme-stats.vercel.app/api?username=Thiagoolivs&show_icons=true&hide_border=true&bg_color=0e0e10&title_color=4F8EF7&icon_color=4F8EF7&text_color=888899&ring_color=4F8EF7&include_all_commits=true&count_private=true" alt="GitHub stats" />
+<img height="155" src="https://github-readme-stats-fast.vercel.app/api?username=Thiagoolivs&show_icons=true&hide_border=true&bg_color=0e0e10&title_color=4F8EF7&icon_color=4F8EF7&text_color=888899&ring_color=4F8EF7&include_all_commits=true&count_private=true" alt="GitHub stats" />
 &nbsp;
-<img height="155" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Thiagoolivs&layout=compact&hide_border=true&bg_color=0e0e10&title_color=4F8EF7&text_color=888899&langs_count=6" alt="Top languages" />
+<img height="155" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=Thiagoolivs&layout=compact&hide_border=true&bg_color=0e0e10&title_color=4F8EF7&text_color=888899&langs_count=6" alt="Top languages" />
 
 <br><br>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Thiagoolivs&bg_color=0e0e10&color=4F8EF7&line=4F8EF7&point=F5A623&hide_border=true&area=true&area_color=4F8EF7" alt="Activity graph" />
+<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Thiagoolivs&theme=github_dark" alt="Contributions" />
 
 <br><br>
 
